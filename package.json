@@ -1,0 +1,23 @@
+{
+  "name": "prayer-app",
+  "productName": "Prayer",
+  "version": "1.0.0",
+  "description": "تذكير الصلاة",
+  "main": "main.js",
+  "author": "Prayer",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win portable"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  },
+  "build": {
+    "appId": "com.local.prayer",
+    "productName": "Prayer",
+    "files": ["main.js", "index.html"],
+    "win": { "target": "portable" },
+    "portable": { "artifactName": "Prayer.exe" }
+  }
+}
